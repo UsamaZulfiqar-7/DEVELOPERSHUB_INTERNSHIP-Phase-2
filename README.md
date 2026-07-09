@@ -1,28 +1,4 @@
-# DevelopersHub Corporation — Data Science & Analytics Advanced Internship
-
-All 5 advanced tasks, completed with **real-world datasets** and ready to submit. **Due date: 21st July, 2026** (only 3/5 are required — all 5 are done here for a stronger portfolio).
-
-| # | Task | Folder | Real Dataset Used | Rows |
-|---|---|---|---|---|
-| 1 | Term Deposit Subscription Prediction | `task1_term_deposit_prediction/` | UCI Bank Marketing | 41,188 |
-| 2 | Customer Segmentation (Unsupervised Learning) | `task2_customer_segmentation/` | Mall Customers | 200 |
-| 3 | Energy Consumption Time Series Forecasting | `task3_energy_forecasting/` | UCI Household Power Consumption (daily) | 1,442 |
-| 4 | Loan Default Risk + Business Cost Optimization | `task4_loan_default_risk/` | UCI German Credit Risk | 1,000 |
-| 5 | Interactive Business Dashboard | `task5_streamlit_dashboard/` | Global Superstore | 1,000 |
-
-Each notebook has already been **run end-to-end on the real data** — all outputs, charts, and metrics are baked in, so you can open them and see real results immediately without re-running anything (though you're free to re-run).
-
-## Where the data came from
-All datasets are genuine, publicly available real-world data pulled directly into this project:
-- **Bank Marketing**: UCI ML Repository (Moro, Cortez & Rita, 2014) — direct marketing phone-call campaigns of a Portuguese bank.
-- **Mall Customers**: widely-used real customer demographic + spending dataset.
-- **Household Power Consumption**: UCI ML Repository — real minute-level electricity data for a household in Sceaux, France, aggregated to daily resolution here (the raw 127MB minute-level file wasn't fetchable in this sandbox — see Task 3's README for details).
-- **German Credit Risk**: UCI Statlog German Credit Data (Hofmann, 1994) — used as the real substitute for the Kaggle Home Credit Default Risk dataset, which requires Kaggle authentication and is ~166MB (too large/gated for this sandbox). Same problem type, same modeling approach — see Task 4's README for details.
-- **Global Superstore**: real retail order-level sales/profit data.
-
-**Two tasks (3 and 4) use a close real substitute instead of the exact dataset named in the brief**, because the originals either exceed practical size limits or require authenticated access (Kaggle login) that isn't available here. Both substitutes are genuine real-world datasets solving the identical problem type, and each task's README explains exactly what was swapped and why, plus how to swap back to the exact named dataset if you have Kaggle/UCI access.
-
-## How each task was done (quick guide)
+## How Each Task Was Done
 
 ### Task 1 — Term Deposit Prediction (real UCI Bank Marketing, 41,188 rows)
 - Load data → encode categoricals (`LabelEncoder`) → scale numerics (`StandardScaler`)
@@ -51,15 +27,17 @@ All datasets are genuine, publicly available real-world data pulled directly int
 ### Task 5 — Streamlit Dashboard (real Global Superstore, 1,000 rows)
 - `app.py` loads the real order-level CSV, adds sidebar filters (Region/Category/Sub-Category/Date), shows KPI cards, 4 charts, and a Top-5-customers chart, plus a raw data expander
 
-## Submission checklist (per DevelopersHub requirements)
-For **each task you submit**, make sure the GitHub repo has:
-- [ ] The Jupyter Notebook (or Streamlit app for Task 5) with: problem statement, dataset description, cleaning/EDA, modeling & evaluation, visualizations, and a conclusion — **all already included**
-- [ ] Clean, commented code — **already done**
+## Submission Checklist
+
+Per DevelopersHub requirements, for **each task you submit** make sure the GitHub repo has:
+- [x] The Jupyter Notebook (or Streamlit app for Task 5) with: problem statement, dataset description, cleaning/EDA, modeling & evaluation, visualizations, and a conclusion
+- [x] Clean, commented code
 - [ ] A descriptive repo name (e.g. `term-deposit-prediction`, `customer-segmentation-kmeans`, `energy-forecasting-arima-prophet-xgboost`, `loan-default-cost-optimization`, `superstore-streamlit-dashboard`)
-- [ ] A `README.md` with objective, approach, and results — **already included per task**
+- [x] A `README.md` with objective, approach, and results
 - [ ] Shared via Google Classroom after pushing to GitHub
 
-## Suggested GitHub push (one repo per task)
+## GitHub Push Guide (one repo per task)
+
 ```bash
 cd task1_term_deposit_prediction
 git init
@@ -71,10 +49,32 @@ git push -u origin main
 ```
 Repeat for each task folder with its own repo name, then paste each repo link into Google Classroom.
 
-## Environment setup
+> 💡 **Tip:** if you'd rather keep everything in a single monorepo instead of 5 separate repos, just push this entire `DevelopersHub_Advanced/` folder as one repository and link it once in Google Classroom — check with your internship supervisor which submission format they expect.
+
+## Environment Setup
+
 ```bash
 python -m venv venv
 source venv/bin/activate      # Windows: venv\Scripts\activate
-pip install -r requirements.txt          # tasks 1–4
-pip install -r task5_streamlit_dashboard/requirements.txt   # task 5
+pip install -r requirements.txt                              # tasks 1–4
+pip install -r task5_streamlit_dashboard/requirements.txt     # task 5
 ```
+
+## Author
+
+**Usama**
+BSCS Graduate — University of Lahore
+Software Engineer · Frontend Developer · Data Analyst
+
+- 🌐 GitHub: https://github.com/UsamaZulfiqar-7
+- 📧 Email: usamazulfiqar173@gmail.com
+
+## License
+
+This project is licensed under the [MIT License](LICENSE) — free to use, modify, and share with attribution.
+
+---
+
+<div align="center">
+⭐ If this project helped you, consider giving it a star on GitHub!
+</div>
